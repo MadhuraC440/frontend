@@ -1,0 +1,17 @@
+.carousel-item img{
+    height:400px;
+    object-fit: fill;
+}
+.carousel-item{
+    transition: transform 1.5s ease-out;
+}
+.card{
+    transition:transform .5s ease-out;
+    margin:3px;
+    width:20vw;
+    height:30vh;
+    will-change: transform;
+}
+.card:hover{
+    transform: scale(1.1);
+}

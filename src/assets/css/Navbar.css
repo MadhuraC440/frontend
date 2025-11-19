@@ -1,0 +1,7 @@
+.navbar-brand{
+    transition: transform .5s ease-in-out;
+}
+.navbar-brand:hover{
+    transform: scale(1.1);
+    text-decoration: underline;
+}
